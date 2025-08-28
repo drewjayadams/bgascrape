@@ -25,12 +25,4 @@ It also attempts to close the site’s newsletter/popup when it appears.
 - Python packages:
   - `selenium`
   - `pandas`
-  - *(optional)* `undetected-chromedriver` if the site starts blocking standard Selenium
-
-Install:
-
-```bash
-python -m venv venv
-source venv/bin/activate          # Windows: venv\Scripts\activate
-pip install --upgrade pip
-pip install selenium pandas undetected-chromedriver
+  - Selenium drivers of your choice (I like chromedriver or undetected-chromedriver based on use case, but make sure robots.txt is friendly) 
